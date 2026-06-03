@@ -484,7 +484,9 @@ with st.sidebar:
     st.markdown("""
     <div style="font-family:'JetBrains Mono',monospace; font-size:0.8rem;
                 color:#6b60a0; text-align:center; margin-top:1rem; line-height:2;">
-        Created by Devina Zuhra Utami ✦<br>
+        Created by<br>
+        <span style="color:#ec4899; font-weight:700;">Devina Zuhra Utami</span><br>
+        <span style="color:#7c3aed; font-weight:700;">& Amelia Putri</span><br>
         Pendidikan Matematika
     </div>""", unsafe_allow_html=True)
 
